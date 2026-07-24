@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Sphere | Sign In</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+
+<div class="login-container">
+    <h1>Quiz Sphere</h1>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <!-- hidden field decides action -->
+        <input type="hidden" name="action" value="{{ action }}">
+
+        <button type="submit">
+            {{ "Sign In" if action == "login" else "Register" }}
+        </button>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+    </form>
+
+    <!-- toggle link -->
+    {% if action == "login" %}
+        <p class="switch">
+            <h3>New user?</h3>
+           <h3> <a href="/?action=register">Register here</a></h3>
+        </p>
+    {% else %}
+    <p class="switch">
+          <h3>Already registered?</h3>
+    <h3> <a href="/">Sign in</a> </h3>
+        </p>
+    {% endif %}
+</div>
+
+</body>
+</html>

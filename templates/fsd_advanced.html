@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FSD Intermediate MCQs</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mcq.css') }}">
+</head>
+<body>
+    <h1 class="title">FSD Intermediate MCQs</h1>
+    <div class="mcq-box">
+        {% for key, q in questions.items() %}
+        <div class="question">
+            <p><strong>Q{{ key }}:</strong> {{ q.question }}</p>
+            {% for i in range(4) %}
+            <div class="option {% if i+1 == q.answer %}correct{% endif %}">
+                <div class="label">{{ ['A','B','C','D'][i] }}</div>
+                <div>{{ q.options[i] }}</div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="back-btn-container">
+        <a href="{{ url_for('fsd_levels') }}" class="back-btn">← Back</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/result.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Quiz Result</h1>
+
+    <div class="quiz-card">
+        <h2>Your Score: {{ percentage }}%</h2>
+        <p>Total Attempts: {{ attempts|length }}</p>
+    </div>
+
+    {% for q in questions %}
+    {% set q_index = loop.index0 %}
+    <div class="quiz-card">
+        <h3 class="question-text">Q{{ loop.index }}. {{ q.question }}</h3>
+
+        <div class="options">
+            {% for option in q.options %}
+            {% set opt_index = loop.index %}
+            <div class="
+                option
+                {% if opt_index == correct_answers[q_index] %} correct {% endif %}
+                {% if opt_index == user_answers[q_index] and opt_index != correct_answers[q_index] %} wrong {% endif %}
+            ">
+                {{ option }}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endfor %}
+
+ <div class="submit-exit">
+
+    {% if last_quiz == 'python' %}
+        <a href="{{ url_for('python_quiz') }}" class="submit-btn">
+            Reattempt Python Quiz
+        </a>
+
+    {% elif last_quiz == 'fsd' %}
+        <a href="{{ url_for('fsd_quiz') }}" class="submit-btn">
+            Reattempt FSD Quiz
+        </a>
+    {% endif %}
+
+    <a href="{{ url_for('quiz_selection') }}" class="exit-btn">Exit</a>
+
+</div>
+</div>
+</body>
+</html>
+

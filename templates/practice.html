@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practice Selection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/practice.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">Choose Your Practice Area 🧠</h1>
+
+    <div class="card-wrapper">
+
+        <!-- Python Card -->
+        <div class="card python">
+            <div class="icon">🐍</div>
+            <h2>Python Practice</h2>
+            <p>Improve logic, loops, functions & problem solving</p>
+           <a href="/practice/python" class="btn">Start Python</a>
+        </div>
+
+        <!-- FSD Card -->
+        <div class="card fsd">
+            <div class="icon">🌐</div>
+            <h2>FSD Practice</h2>
+            <p>HTML, CSS, JavaScript & Flask hands-on practice</p>
+            <a href="/practice/fsd" class="btn">Start FSD</a>
+        </div>
+
+    </div>
+
+    <a href="{{ url_for('dashboard') }}" class="submit1-btn">⬅ Back </a>
+</div>
+
+</body>
+</html>

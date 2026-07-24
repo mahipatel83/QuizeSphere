@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Beginner Python Practice</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mcq.css') }}">
+    <style>
+        /* ✅ Multiline question styling */
+        .question-text {
+            white-space: pre-wrap; /* preserve line breaks */
+            font-family: Consolas, monospace;
+            background: #f5f5f5;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        /* Dark mode support */
+        body.dark .question-text {
+            background: #1e1e1e;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+<h2 class="title">Beginner Python MCQs</h2>
+
+<div class="mcq-box">
+    {% for qid, q in questions.items() %}
+    <div class="question">
+        <!-- ✅ Multiline question support -->
+        <pre class="question-text">{{ qid }}. {{ q.question }}</pre>
+
+        {% for option in q.options %}
+        <div class="option
+            {% if loop.index == q.answer %}correct{% endif %}">
+            <div class="label">{{ ['A','B','C','D'][loop.index0] }}</div>
+            <span>{{ option }}</span>
+        </div>
+        {% endfor %}
+    </div>
+    {% endfor %}
+</div>
+
+<div class="back-btn-container">
+    <a href="{{ url_for('python_levels') }}" class="back-btn">← Back</a>
+</div>
+</body>
+</html>

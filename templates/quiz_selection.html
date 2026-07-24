@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Choose Your Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/quiz_selection.css') }}">
+</head>
+<body>
+  
+
+<div class="container">
+  <h1>Select Your Quiz </h1>
+
+  <div class="quiz-container">
+    <div class="quiz-card">
+     <div class="icon">🐍</div>
+
+      <h2>Python Quiz</h2>
+      <p>
+        Test your Python skills: Beginner,<br>
+        Intermediate, Advanced
+      </p>
+      <!-- <button class="quiz-btn" type="button"> -->
+        <a href="{{ url_for('python_quiz') }}" class="quiz-btn">Start Quiz</a>
+    
+    </div>
+
+    <div class="quiz-card">
+            <div class="icon">🌐</div>
+
+      <h2>FSD Quiz</h2>
+      <p>
+        Test your FSD skills: Beginner,<br>
+        Intermediate, Advanced
+      </p>
+      <!-- <button class="quiz-btn" type="button"> -->
+        <a href="{{ url_for('fsd_quiz') }}" class="quiz-btn">Start Quiz</a>
+  
+      </button>
+    </div>
+  </div>
+<a href="{{ url_for('dashboard') }}" class="submit-btn">⬅ Back </a>
+</body>
+</html>
+

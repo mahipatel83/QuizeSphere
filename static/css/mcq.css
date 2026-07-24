@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    padding: 30px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mcq-box {
+    max-width: 900px;
+    margin: auto;
+}
+
+.question {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.option {
+    border: 2px solid #ddd;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.option .label {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.option .text {
+    font-size: 16px;
+}
+
+/* ✅ GREEN CORRECT CARD */
+.correct {
+    border-color: #2ecc71;
+    background: #e9f9f0;
+}
+
+.correct .label {
+    background: #2ecc71;
+    color: white;
+}
+
+.back-btn-container {
+  max-width: 900px;
+  margin: 0 auto 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #2ecc71;   /* important */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;  /* FIX */
+}
+
+.back-btn:hover {
+  background-color: #27ae60;   /* important */
+}

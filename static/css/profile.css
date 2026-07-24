@@ -1,0 +1,242 @@
+/* ===== Background ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #f9f9ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Main Container ===== */
+.profile-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.profile{
+    font-size: 50px;
+    font-family: serif;
+}
+
+/* ===== Glass Card Style ===== */
+.profile-card,
+.quiz-card {
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    color: #222;
+    border: 1px solid rgba(255,255,255,0.4);
+    transition: 0.4s ease;
+}
+
+.profile-card:hover,
+.quiz-card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* ===== Titles ===== */
+h2, h3, h4 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-family: serif;
+
+}
+
+/* ===== User Info ===== */
+.user-info {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-family: serif;
+}
+
+.user-info p {
+    margin: 5px 0;
+}
+
+/* ===== Update Form ===== */
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+form input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 200px;
+}
+
+form button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #6c63ff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    color: white;
+}
+
+form button:hover {
+    background: #574fd6;
+}
+
+/* ===== Attempts Section ===== */
+.attempt-box {
+    margin-top: 20px;
+}
+
+/* ===== Individual Attempt Card ===== */
+.attempt-card {
+    background: rgba(255, 255, 255, 0.4);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.attempt-card:hover {
+    transform: scale(1.03);
+}
+
+/* ===== Score Text ===== */
+.score {
+    float: right;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* ===== Progress Bar ===== */
+.progress-bar {
+    height: 8px;
+    border-radius: 5px;
+    margin-top: 8px;
+    background: rgba(0,0,0,0.08);
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: #6c63ff;
+    transition: width 0.5s ease-in-out;
+}
+
+/* ===== No Data ===== */
+.no-data {
+    text-align: center;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* ===== Modal ===== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: rgba(255,255,255,0.9);
+    color: #222;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+    animation: popup 0.3s ease-in-out;
+}
+
+.modal-buttons {
+    margin-top: 20px;
+}
+
+.yes-btn {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.action-btn {
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #4f9cff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.action-btn:hover {
+    transform: scale(1.05);
+}
+
+.logout-btn {
+    margin-top: 5px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #ff6b6b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    transform: scale(1.05);
+}
+.button-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.back-btn{
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #4f9cff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.back-btn:hover {
+    transform: scale(1.05);
+}
+
+.font-s1{
+    font-size: 40px;
+    font-family: serif;
+    text-align: center;
+    margin-left: auto;
+}
+@keyframes popup {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

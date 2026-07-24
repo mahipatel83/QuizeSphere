@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Sphere</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1 class="main-heading">Welcome to Quiz Zone 🚀</h1>
+
+    <div class="options">
+        <!-- Practice Box -->
+<div class="box practice">
+    <h2>Practice</h2>
+    <p>Increase your IQ level by daily practice</p>
+    <a href="{{ url_for('practice') }}" class="btn">Start Practice</a>
+</div>
+
+<!-- Quiz Box -->
+<div class="box quiz">
+    <h2>Quiz</h2>
+    <p>Test your IQ level with real quizzes</p>
+    <a href="{{ url_for('quiz_selection') }}" class="btn">Start Quiz</a>
+</div>
+    </div>
+
+    <div class="profile-icon">
+    <a href="{{ url_for('profile') }}">
+        👤 
+    </a>
+</div>
+
+<!-- Exit Button -->
+<div class="exit-btn">
+    <a href="{{ url_for('login_register') }}" class="btn-exit">Exit</a>
+</div>
+</div>
+
+</body>
+</html>

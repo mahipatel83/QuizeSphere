@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    text-align: center;
+}
+
+.title {
+    font-size: 42px;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+.card-wrapper {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 320px;
+    padding: 35px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.15), transparent);
+    transform: rotate(25deg);
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+}
+
+.icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    color: white;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Python Theme */
+.python .btn {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+/* FSD Theme */
+.fsd .btn {
+    background: linear-gradient(45deg, #f857a6, #ff5858);
+}
+
+.btn:hover {
+    opacity: 0.85;
+    letter-spacing: 1px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 40px;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+/* FIX CLICK ISSUE */
+.btn {
+  position: relative;
+  z-index: 1000;
+  pointer-events: auto;
+}
+.submit1-btn{
+  display:inline-block;
+  padding:12px 30px;
+   background:#8598ce;
+  color:white;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold;
+  margin-top:50px;
+}
+.submit1-btn:hover{
+  opacity: 0.7;
+  transform: scale(1.05);
+}
+.card::before,
+.card::after,
+.icon {
+  pointer-events: none;
+}

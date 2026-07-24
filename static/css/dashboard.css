@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.main-heading {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 60px;
+}
+
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.box {
+    background: white;
+    width: 400px;
+    height:200px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+}
+
+.box h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.box p {
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.practice {
+    border-top: 6px solid #28a745;
+}
+
+.quiz {
+    border-top: 6px solid #dc3545;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: white;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.practice .btn {
+    background: #28a745;
+}
+
+.quiz .btn {
+    background: #dc3545;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.profile-icon{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:58px;
+}
+
+.profile-icon a{
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,0.15);
+    padding:10px 15px;
+    border-radius:50%;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.profile-icon a:hover {
+    background:rgba(255,255,255,0.35);
+    transform:scale(1.1);
+  
+}
+
+.back1-btn{
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #4f9cff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+
+/* Exit Button Styling */
+.exit-btn {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-exit {
+    background-color:#1245ec;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-exit:hover {
+    background-color: #cc0000;
+}

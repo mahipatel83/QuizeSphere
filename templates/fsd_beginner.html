@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>FSD Beginner Practice</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/mcq.css') }}">
+</head>
+<body>
+
+<div class="back-btn-container">
+    <a href="{{ url_for('fsd_levels') }}" class="back-btn">⬅ Back</a>
+</div>
+
+<h1 class="title">FSD Beginner MCQs</h1>
+
+<div class="mcq-box">
+    {% for qno, qdata in questions.items() %}
+    <div class="question">
+        <p><strong>{{ qno }}. {{ qdata.question }}</strong></p>
+
+        {% for opt in qdata.options %}
+        <div class="option {% if loop.index == qdata.answer %}correct{% endif %}">
+            <div class="label">{{ ["A","B","C","D"][loop.index0] }}</div>
+            <div>{{ opt }}</div>
+        </div>
+        {% endfor %}
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>

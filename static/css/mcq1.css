@@ -1,0 +1,275 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #3764ac, #9b159b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    width: 800px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    background: linear-gradient(90deg, #fafcfc, #f5f4f7, #f7f4f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.quiz-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+}
+
+.quiz-card h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-btn {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: left;
+    font-size: 16px;
+}
+
+.option-btn:hover {
+    background: rgba(34, 211, 238,0.3);
+}
+
+.option-btn.selected {
+    background-color: #22c55e;
+    color: #fff;
+    font-weight: bold;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.nav-buttons button {
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.nav-buttons button:hover {
+    background: #60a5fa;
+}
+
+.submit-exit {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.submit-btn {
+    padding: 12px 30px;
+    border-radius: 12px;
+    border: none;
+    background: #22c55e;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.submit-btn:hover {
+    background: #16a34a;
+}
+
+.exit-btn {
+    padding: 12px 30px;
+    border-radius: 12px;
+    background: #ef4444;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.exit-btn:hover {
+    background: #dc2626;
+}
+
+.correct {
+    color: #22c55e; 
+    font-weight: bold;
+}
+
+.wrong {
+    color: #ef4444; 
+    font-weight: bold;
+} */
+
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #e3e6eb, #c4c6cf);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    width: 800px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    background: linear-gradient(90deg, #22d3ee, #a78bfa, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Quiz Card */
+.quiz-card {
+    background: rgba(255,255,255,0.85);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Question text → BLACK */
+.quiz-card h2 {
+    color: black;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Options */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Option buttons → BLACK */
+.option-btn {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(0,0,0,0.05);
+    color: black;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.option-btn:hover {
+    background: rgba(34, 211, 238, 0.25);
+}
+
+/* Selected → GREEN (same as result page) */
+.option-btn.selected {
+    background-color: #22c55e;
+    color: white;
+    font-weight: bold;
+}
+
+/* Navigation buttons */
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.nav-buttons button {
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-buttons button:hover {
+    background: #60a5fa;
+}
+
+/* Submit & Exit */
+.submit-exit {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.submit-btn {
+    padding: 12px 30px;
+    border-radius: 12px;
+    border: none;
+    background: #22c55e;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #16a34a;
+}
+
+.exit-btn {
+    padding: 12px 30px;
+    border-radius: 12px;
+    background: #ef4444;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.exit-btn:hover {
+    background: #dc2626;
+}

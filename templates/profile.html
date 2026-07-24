@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/profile.css') }}">
+</head>
+<body>
+
+<div class="profile-container">
+
+    <div class="profile-card">
+        <h2 class="profile">👤 Profile </h2>
+
+        <div class="user-info">
+           <p><strong>Name:</strong> {{ user_name }}</p>
+           <p><strong>Password:</strong> {{ '*' * password|length }}</p>
+        </div>
+
+        <!-- Update Button -->
+        <button class="action-btn" onclick="showInput()">Update Name</button>
+
+        <!-- Hidden Update Form -->
+        <form id="updateForm" method="POST" action="/update_name" style="display:none; margin-top:15px;">
+            <input type="text" name="new_name" placeholder="Enter new name" required>
+            <button type="button" onclick="openModal()">Save</button>
+        </form>
+        <br>
+
+        <!-- Logout Button -->
+         <div class="button-row">
+        <a href="{{ url_for('logout') }}">
+            <button class="logout-btn">Logout</button>
+        </a>
+        <br>
+        <a href="{{ url_for('dashboard') }}">
+        <button class="back-btn">⬅ Back </button>
+    </a>
+    </div>
+    </div>
+    <div >
+    <h5 class="font-s1">Score Board  📊</h5>
+    </div>
+    <!-- Quiz Attempts Section -->
+    <div class="attempt-box">
+        
+        <h4>🐍 Python Score </h4>
+        {% if python_attempts %}
+            {% for attempt in python_attempts %}
+            <div class="attempt-card">
+                <span>Attempt {{ loop.index }}</span>
+                <span class="score">{{ attempt|round(2) }}%</span>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p class="no-data">No attempts yet</p>
+        {% endif %}
+    </div>
+
+    <div class="attempt-box">
+        <h4>🌐 FSD Score</h4>
+
+        {% if fsd_attempts %}
+            {% for attempt in fsd_attempts %}
+            <div class="attempt-card">
+                <span>Attempt {{ loop.index }}</span>
+                <span class="score">{{ attempt|round(2) }}%</span>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p class="no-data">No attempts yet</p>
+        {% endif %}
+    </div>
+
+</div>
+
+<!-- Modal -->
+<div id="confirmModal" class="modal">
+  <div class="modal-content">
+    <h3>⚠ Confirm Update</h3>
+    <p>Are you sure you want to change your name?</p>
+    <div class="modal-buttons">
+      <button class="yes-btn" onclick="submitForm()">Yes</button>
+      <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function showInput() {
+    document.getElementById("updateForm").style.display = "block";
+}
+
+function openModal() {
+    document.getElementById("confirmModal").style.display = "flex";
+}
+
+function closeModal() {
+    document.getElementById("confirmModal").style.display = "none";
+}
+
+function submitForm() {
+    document.getElementById("updateForm").submit();
+}
+</script>
+</body>
+</html>
