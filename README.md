@@ -135,19 +135,6 @@ http://127.0.0.1:5000
 
 ---
 
-# 📈 Future Enhancements
-
-- 🤖 AI Generated Questions
-- 📜 Certificate Generation
-- 🏆 Leaderboard
-- 🌙 Dark Mode
-- 📧 Email Verification
-- 🔄 Password Reset
-- 📱 Mobile Optimization
-- ☁️ Cloud Database Integration
-
----
-
 # 📚 Learning Outcomes
 
 - Flask Framework
