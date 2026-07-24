@@ -77,7 +77,7 @@ QuizSphere/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/QuizSphere.git
+git clone https://github.com/mahipatel83/QuizSphere.git
 ```
 
 ### Go to Project Folder
@@ -157,14 +157,6 @@ http://127.0.0.1:5000
 - Authentication
 - HTML, CSS & JavaScript
 - Git & GitHub
-
----
-
-# 👨‍💻 Developer
-
-**Mahi Patel**
-
-GitHub: https://github.com/mahipatel83
 
 ---
 
