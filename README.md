@@ -164,7 +164,7 @@ http://127.0.0.1:5000
 
 **Mahi Patel**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/mahipatel83
 
 ---
 
